@@ -40,7 +40,7 @@ object frmDigger: TfrmDigger
       Font.Charset = DEFAULT_CHARSET
       Font.Color = clMaroon
       Font.Height = -12
-      Font.Name = 'Tahoma'
+      Font.Name = 'Segoe UI'
       Font.Style = [fsBold]
       ParentFont = False
     end
